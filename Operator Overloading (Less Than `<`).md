@@ -25,7 +25,11 @@ To write a Python program that demonstrates **operator overloading** by overload
 ---
 
 ## 💻 Program
+<img width="680" height="527" alt="image" src="https://github.com/user-attachments/assets/d9efd3a5-8c12-459f-9c47-3a07274e0868" />
 
 ## Output
+<img width="278" height="140" alt="image" src="https://github.com/user-attachments/assets/635aece5-1f0b-47b1-b556-753ee861d085" />
+
 
 ## Result
+Thus, a Python program demonstrating operator overloading was successfully written and executed by defining the __lt__() special method in class A to overload the less than (<) operator and comparing two objects (ob1 and ob2).
